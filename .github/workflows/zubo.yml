@@ -2,19 +2,24 @@ name: zubo
 
 on:
   schedule:
-    - cron: '25 18 * * *'   # UTC 25:18 = 北京 2:25
+    # GitHub cron 按 UTC 计算。北京 6:00 = UTC 22:00
+    # 特意排在 zubo2（北京 8:00）之前：先扫新 IP，zubo2 再用新 IP 生成列表
+    # 改动 cron 行也可强制 GitHub 重新注册 fork 的定时任务
+    - cron: '0 22 * * *'   # UTC 22:00 = 北京 06:00
   workflow_dispatch:
 
 jobs:
   run-script:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v3
         with:
-          fetch-depth: 0   
-      
+          fetch-depth: 0
+
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
@@ -31,9 +36,9 @@ jobs:
 
       - name: 更新组播源
         run: |
-          git pull
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add .
-          git commit -m "更新组播源"
+          git add -A
+          git diff --cached --quiet && echo "无变化" && exit 0
+          git commit -m "更新组播源 $(date +'%Y-%m-%d %H:%M:%S')"
           git push
