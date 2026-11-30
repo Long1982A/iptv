@@ -2,7 +2,12 @@ name: zubo2
 
 on:
   schedule:
-    - cron: '25 3 * * *'   # UTC 03:25 = 北京 11:25
+    # GitHub cron 一律按 UTC 计算（与环境里的 TZ 无关）
+    # 北京 8:00  = UTC 00:00
+    # 北京 17:00 = UTC 09:00
+    # 改 cron 行也可强制 GitHub 重新注册 fork 仓库的定时任务
+    - cron: '0 0 * * *'   # UTC 00:00 = 北京 08:00
+    - cron: '0 9 * * *'   # UTC 09:00 = 北京 17:00
   workflow_dispatch:
 
 jobs:
