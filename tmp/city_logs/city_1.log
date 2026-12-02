@@ -2,24 +2,24 @@
 从 'ip/浙江电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 8 个,开始测速（并发 5）······
-[测速] bit.nlmxy.cn:4000  ->  531.62 k
-[测速] dous.cc:4023  ->  1003.25 k
-[测速] www.kod.nlmxy.cn:4000  ->  558.97 k
-[测速] 125.123.141.122:44022  ->  1018.50 k
-[测速] dootask.nlmxy.cn:4000  ->  494.31 k
-[测速] www.nlmxy.cn:4000  ->  661.20 k
+[测速] dous.cc:4023  ->  1002.65 k
+[测速] www.kod.nlmxy.cn:4000  ->  177.81 k
+[测速] 125.123.141.122:44022  ->  955.53 k
+[测速] www.nlmxy.cn:4000  ->  280.92 k
+[测速] dootask.nlmxy.cn:4000  ->  229.58 k
+[测速] bit.nlmxy.cn:4000  ->  367.05 k
 [测速] www.tangtuanpp.fun:4000  ->  0.00 B
-[测速] zjhuct.synology.me:8881  ->  911.87 k
+[测速] zjhuct.synology.me:8881  ->  1010.19 k
 测速完成，共 8 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-125.123.141.122:44022  1018.50 k
-dous.cc:4023           1003.25 k
-zjhuct.synology.me:8881 911.87 k
-www.nlmxy.cn:4000      661.20 k
-www.kod.nlmxy.cn:4000  558.97 k
-bit.nlmxy.cn:4000      531.62 k
-dootask.nlmxy.cn:4000  494.31 k
+zjhuct.synology.me:8881 1010.19 k
+dous.cc:4023           1002.65 k
+125.123.141.122:44022  955.53 k
+bit.nlmxy.cn:4000      367.05 k
+www.nlmxy.cn:4000      280.92 k
+dootask.nlmxy.cn:4000  229.58 k
+www.kod.nlmxy.cn:4000  177.81 k
 www.tangtuanpp.fun:4000 0.00 B
 ---------------------------
 浙江电信 测试完成，生成可用文件：'txt/浙江电信.txt'
