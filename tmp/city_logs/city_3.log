@@ -3,35 +3,35 @@
 开始连通性检测（并发 50）...
 连接成功 18 个,开始测速（并发 5）······
 [测速] dx.joygala.cn:8118  ->  0.00 B
-[测速] 980413.xyz:6000  ->  781.59 k
-[测速] ali.wxj520.top:8188  ->  1.01 M
-[测速] h.vanshun.com:8802  ->  970.70 k
-[测速] 202.8090pc.cn:58888  ->  737.33 k
-[测速] j1900.silicaite.com:58888  ->  985.92 k
-[测速] j1900.silicaite.top:58888  ->  1017.59 k
-[测速] qh.diaglepm.cn:8333  ->  1.01 M
-[测速] njbobo.com:4022  ->  1.02 M
-[测速] njbobo.mycloudnas.com:4022  ->  949.82 k
+[测速] ali.wxj520.top:8188  ->  1009.07 k
+[测速] h.vanshun.com:8802  ->  920.81 k
+[测速] 202.8090pc.cn:58888  ->  631.62 k
+[测速] 980413.xyz:6000  ->  43.41 k
+[测速] j1900.silicaite.com:58888  ->  1.01 M
+[测速] j1900.silicaite.top:58888  ->  1.01 M
 [测速] mail.ck.wiki:4022  ->  1.02 M
-[测速] st.dhdasheng.cn:8188  ->  996.76 k
+[测速] njbobo.com:4022  ->  1.02 M
+[测速] st.dhdasheng.cn:8188  ->  1005.35 k
+[测速] njbobo.mycloudnas.com:4022  ->  1003.80 k
+[测速] qh.diaglepm.cn:8333  ->  392.36 k
+[测速] www.922928.de:5888  ->  660.10 k
 [测速] z.d4p.cn:8000  ->  0.00 B
-[测速] www.922928.de:5888  ->  1.01 M
-[测速] www.huijie5421.cn:8800  ->  888.64 k
-[测速] xuekuan.site:8088  ->  873.85 k
-[测速] www.yzddy.top:8800  ->  1.01 M
-[测速] xurishangcheng.top:10888  ->  1009.47 k
+[测速] xurishangcheng.top:10888  ->  801.21 k
+[测速] www.huijie5421.cn:8800  ->  989.92 k
+[测速] www.yzddy.top:8800  ->  1.02 M
+[测速] xuekuan.site:8088  ->  849.59 k
 测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
 njbobo.com:4022        1.02 M
 mail.ck.wiki:4022      1.02 M
-ali.wxj520.top:8188    1.01 M
-www.yzddy.top:8800     1.01 M
-www.922928.de:5888     1.01 M
-qh.diaglepm.cn:8333    1.01 M
-j1900.silicaite.top:58888 1017.59 k
-xurishangcheng.top:10888 1009.47 k
-st.dhdasheng.cn:8188   996.76 k
-j1900.silicaite.com:58888 985.92 k
+www.yzddy.top:8800     1.02 M
+j1900.silicaite.com:58888 1.01 M
+j1900.silicaite.top:58888 1.01 M
+ali.wxj520.top:8188    1009.07 k
+st.dhdasheng.cn:8188   1005.35 k
+njbobo.mycloudnas.com:4022 1003.80 k
+www.huijie5421.cn:8800 989.92 k
+h.vanshun.com:8802     920.81 k
 ---------------------------
 江苏电信 测试完成，生成可用文件：'txt/江苏电信.txt'
