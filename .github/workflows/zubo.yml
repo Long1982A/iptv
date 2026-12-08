@@ -41,4 +41,9 @@ jobs:
           git add -A
           git diff --cached --quiet && echo "无变化" && exit 0
           git commit -m "更新组播源 $(date +'%Y-%m-%d %H:%M:%S')"
-          git push
+          # 【新增】推送前先把本地提交变基到远程最新，避免"重跑旧任务/他人新提交"
+          # 导致本地落后、push 被拒（exit code 1）的问题。
+          # zubo 只写 ip/ 与 zubo_all*，与手动改的 template/、zubo2 写的 txt/ 不重叠，
+          # 所以 rebase 一般能自动完成，不会产生新冲突。
+          git pull --rebase origin main
+          git push origin HEAD:main
