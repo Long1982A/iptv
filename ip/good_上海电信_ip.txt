@@ -1,4 +1,3 @@
-116.230.54.130:33988
 116.233.67.80:8899
 1266.kshome1266.top:8701
 218.1.145.110:30100
@@ -9,3 +8,4 @@ cloud.sunrisecom.wang:8888
 home.wscxy.fun:30100
 wsc2007123.myds.me:30100
 www.800128.xyz:62888
+www.rogerxlj.top:9998

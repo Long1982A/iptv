@@ -1,27 +1,31 @@
 ======== 开始检索 湖北电信 ========
 从 'ip/湖北电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 9 个,开始测速（并发 5）······
-[测速] paul.paulli.fun:8188  ->  1004.38 k
-[测速] site.zhouqi.homes:4022  ->  471.53 k
-[测速] sy.mc.paulli.fun:8188  ->  1015.71 k
-[测速] ud.mc.paulli.fun:8188  ->  971.23 k
-[测速] alist.xicp.fun:52057  ->  274.69 k
-[测速] www.3872327.top:1225  ->  39.37 k
-[测速] www.661130.xyz:8188  ->  844.14 k
-[测速] xuanxindong.mycloudnas.com:10001  ->  35.70 k
-[测速] yong1166.vicp.net:9999  ->  468.82 k
-测速完成，共 9 条结果。
+连接成功 12 个,开始测速（并发 5）······
+[测速] 61.184.232.194:8888  ->  460.33 k
+[测速] 59.173.122.83:19999  ->  457.07 k
+[测速] paul.paulli.fun:8188  ->  1.00 M
+[测速] alist.xicp.fun:52057  ->  7.88 k
+[测速] 59.174.163.142:10000  ->  333.77 k
+[测速] site.zhouqi.homes:4022  ->  484.17 k
+[测速] sy.mc.paulli.fun:8188  ->  1004.00 k
+[测速] www.3872327.top:1225  ->  416.50 k
+[测速] ud.mc.paulli.fun:8188  ->  1.00 M
+[测速] www.661130.xyz:8188  ->  1010.96 k
+[测速] xuanxindong.mycloudnas.com:10001  ->  11.27 k
+[测速] yong1166.vicp.net:9999  ->  474.16 k
+测速完成，共 12 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-sy.mc.paulli.fun:8188  1015.71 k
-paul.paulli.fun:8188   1004.38 k
-ud.mc.paulli.fun:8188  971.23 k
-www.661130.xyz:8188    844.14 k
-site.zhouqi.homes:4022 471.53 k
-yong1166.vicp.net:9999 468.82 k
-alist.xicp.fun:52057   274.69 k
-www.3872327.top:1225   39.37 k
-xuanxindong.mycloudnas.com:10001 35.70 k
+paul.paulli.fun:8188   1.00 M
+ud.mc.paulli.fun:8188  1.00 M
+www.661130.xyz:8188    1010.96 k
+sy.mc.paulli.fun:8188  1004.00 k
+site.zhouqi.homes:4022 484.17 k
+yong1166.vicp.net:9999 474.16 k
+61.184.232.194:8888    460.33 k
+59.173.122.83:19999    457.07 k
+www.3872327.top:1225   416.50 k
+59.174.163.142:10000   333.77 k
 ---------------------------
 湖北电信 测试完成，生成可用文件：'txt/湖北电信.txt'
