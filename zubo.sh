@@ -102,11 +102,12 @@ case $city_choice in
     69) city="青海电信";     stream="rtp/239.120.1.119:8260" ;;
     70) city="青海联通";     stream="rtp/239.120.2.145:5141" ;;
     71) city="西藏电信";     stream="rtp/239.105.0.102:5140" ;;
+    72) city="辽宁联通2";   stream="rtp/232.0.0.187:1234" ;;
     0)
-        echo "并发测试全部 71 个城市（城市并发=$CITY_JOBS）..."
+        echo "并发测试全部 72 个城市（城市并发=$CITY_JOBS）..."
         mkdir -p tmp/city_logs
         running=0
-        for opt in $(seq 1 71); do
+        for opt in $(seq 1 72); do
             (
                 log="tmp/city_logs/city_${opt}.log"
                 NC_JOBS="$NC_JOBS" SPEED_JOBS="$SPEED_JOBS" \
