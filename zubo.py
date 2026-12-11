@@ -26,6 +26,23 @@ def is_ipv4(s):
     return all(p.isdigit() and 0 <= int(p) <= 255 for p in parts)
 
 
+def is_ipv4_or_range(s):
+    """校验 config 里的 IP：普通 IPv4，或第三段写成 a-b 范围（如 116.2.160-175.1）。
+    范围写法供 option 2/12 在 generate_ip_ports 里展开成多个 C 段。"""
+    parts = s.split('.')
+    if len(parts) != 4:
+        return False
+    a, b, c, d = parts
+    def numeric(x):
+        return x.isdigit() and 0 <= int(x) <= 255
+    if not (numeric(a) and numeric(b) and numeric(d)):
+        return False
+    if '-' in c:
+        seg = c.split('-')
+        return len(seg) == 2 and all(numeric(x) for x in seg) and int(seg[0]) <= int(seg[1])
+    return numeric(c)
+
+
 def parse_ip_port(entry):
     """尝试把 'a.b.c.d:port' 解析成 (ip, port)；失败返回 None（说明是域名或非法行）"""
     try:
@@ -47,8 +64,8 @@ def read_config(config_file):
                     parts = line.strip().split(',')
                     try:
                         ip_part, port = parts[0].strip().split(':')
-                        if not is_ipv4(ip_part):
-                            print(f"第{line_num}行非IPv4地址，跳过：{line.strip()}")
+                        if not is_ipv4_or_range(ip_part):
+                            print(f"第{line_num}行非IPv4地址/范围，跳过：{line.strip()}")
                             continue
                         a, b, c, d = ip_part.split('.')
                         option = int(parts[1])
