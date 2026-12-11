@@ -1,4 +1,5 @@
 111.196.134.194:20000
+123.118.53.102:8686
 6.triq.cc:8012
 fnos.cgproxy.cn:4022
 guoxue.synology.me:57022
