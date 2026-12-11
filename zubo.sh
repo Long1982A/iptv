@@ -102,7 +102,7 @@ case $city_choice in
     69) city="青海电信";     stream="rtp/239.120.1.119:8260" ;;
     70) city="青海联通";     stream="rtp/239.120.2.145:5141" ;;
     71) city="西藏电信";     stream="rtp/239.105.0.102:5140" ;;
-    72) city="辽宁联通2";   stream="rtp/232.0.0.187:1234" ;;
+    72) city="辽宁联通2";   stream="rtp/232.0.0.15:8638" ;;
     0)
         echo "并发测试全部 72 个城市（城市并发=$CITY_JOBS）..."
         mkdir -p tmp/city_logs
