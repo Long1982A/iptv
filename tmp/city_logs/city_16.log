@@ -4,34 +4,34 @@
 连接成功 18 个,开始测速（并发 5）······
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] 111.196.134.194:20000  ->  508.19 k
-[测速] fnos.cgproxy.cn:4022  ->  786.73 k
-[测速] guoxue7.3322.org:57022  ->  935.72 k
-[测速] 6.triq.cc:8012  ->  943.12 k
-[测速] home.zgnc.fun:8821  ->  1.12 M
-[测速] home.zgnc.fun:8824  ->  1.12 M
+[测速] 123.118.53.102:8686  ->  949.01 k
+[测速] 6.triq.cc:8012  ->  943.67 k
+[测速] fnos.cgproxy.cn:4022  ->  902.98 k
+[测速] guoxue7.3322.org:57022  ->  586.23 k
+[测速] 111.196.134.194:20000  ->  86.96 k
+[测速] home.zgnc.fun:8821  ->  1.23 M
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] n2.192372.xyz:8888  ->  950.29 k
-[测速] naslmd2.myqnapcloud.com:4022  ->  80.93 k
-[测速] rt.096096.xyz:61612  ->  939.88 k
-[测速] qqdwtypm.f3322.org:64022  ->  893.16 k
-[测速] superpostmail.3322.org:1193  ->  949.08 k
-[测速] triq.cc:8012  ->  938.94 k
-[测速] www.ljun.cc:4022  ->  952.81 k
-[测速] www.49156116.xyz:23234  ->  941.75 k
-[测速] www.photoby.us:28012  ->  949.56 k
+[测速] n2.192372.xyz:8888  ->  954.79 k
+[测速] home.zgnc.fun:8824  ->  1.23 M
+[测速] naslmd2.myqnapcloud.com:4022  ->  805.68 k
+[测速] rt.096096.xyz:61612  ->  950.02 k
+[测速] superpostmail.3322.org:1193  ->  589.01 k
+[测速] triq.cc:8012  ->  952.97 k
+[测速] www.49156116.xyz:23234  ->  586.23 k
+[测速] www.ljun.cc:4022  ->  596.63 k
+[测速] www.photoby.us:28012  ->  585.52 k
 测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8824     1.12 M
-home.zgnc.fun:8821     1.12 M
-www.ljun.cc:4022       952.81 k
-n2.192372.xyz:8888     950.29 k
-www.photoby.us:28012   949.56 k
-superpostmail.3322.org:1193 949.08 k
-6.triq.cc:8012         943.12 k
-www.49156116.xyz:23234 941.75 k
-rt.096096.xyz:61612    939.88 k
-triq.cc:8012           938.94 k
+home.zgnc.fun:8824     1.23 M
+home.zgnc.fun:8821     1.23 M
+n2.192372.xyz:8888     954.79 k
+triq.cc:8012           952.97 k
+rt.096096.xyz:61612    950.02 k
+123.118.53.102:8686    949.01 k
+6.triq.cc:8012         943.67 k
+fnos.cgproxy.cn:4022   902.98 k
+naslmd2.myqnapcloud.com:4022 805.68 k
+www.ljun.cc:4022       596.63 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'
