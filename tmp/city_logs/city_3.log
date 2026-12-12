@@ -3,37 +3,37 @@
 开始连通性检测（并发 50）...
 连接成功 20 个,开始测速（并发 5）······
 [测速] dx.joygala.cn:8118  ->  0.00 B
-[测速] 980413.xyz:6000  ->  226.15 k
-[测速] 202.8090pc.cn:58888  ->  855.87 k
-[测速] 58.212.158.88:4022  ->  1.00 M
-[测速] 49.71.188.6:4022  ->  1.02 M
-[测速] ali.wxj520.top:8188  ->  1.04 M
-[测速] h.vanshun.com:8802  ->  1.03 M
-[测速] j1900.silicaite.top:58888  ->  1.02 M
+[测速] 58.212.158.88:4022  ->  1.02 M
+[测速] 49.71.188.6:4022  ->  979.56 k
+[测速] 980413.xyz:6000  ->  878.63 k
+[测速] ali.wxj520.top:8188  ->  1017.67 k
+[测速] 202.8090pc.cn:58888  ->  655.65 k
+[测速] h.vanshun.com:8802  ->  931.30 k
+[测速] mail.ck.wiki:4022  ->  887.26 k
 [测速] j1900.silicaite.com:58888  ->  1.02 M
-[测速] njbobo.mycloudnas.com:4022  ->  1023.37 k
-[测速] njbobo.com:4022  ->  1.02 M
-[测速] mail.ck.wiki:4022  ->  1015.23 k
-[测速] qh.diaglepm.cn:8333  ->  24.12 k
-[测速] www.922928.de:5888  ->  1.03 M
-[测速] st.dhdasheng.cn:8188  ->  1018.78 k
-[测速] www.huijie5421.cn:8800  ->  1.03 M
-[测速] www.yzddy.top:8800  ->  1.03 M
-[测速] xuekuan.site:8088  ->  1.03 M
+[测速] j1900.silicaite.top:58888  ->  1.02 M
+[测速] njbobo.com:4022  ->  919.02 k
+[测速] njbobo.mycloudnas.com:4022  ->  840.47 k
+[测速] qh.diaglepm.cn:8333  ->  31.87 k
+[测速] www.922928.de:5888  ->  1.01 M
+[测速] st.dhdasheng.cn:8188  ->  991.01 k
+[测速] www.huijie5421.cn:8800  ->  999.83 k
+[测速] xuekuan.site:8088  ->  901.53 k
+[测速] www.yzddy.top:8800  ->  969.40 k
+[测速] xurishangcheng.top:10888  ->  969.07 k
 [测速] z.d4p.cn:8000  ->  0.00 B
-[测速] xurishangcheng.top:10888  ->  1.03 M
 测速完成，共 20 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-ali.wxj520.top:8188    1.04 M
-www.huijie5421.cn:8800 1.03 M
-h.vanshun.com:8802     1.03 M
-xurishangcheng.top:10888 1.03 M
-www.yzddy.top:8800     1.03 M
-xuekuan.site:8088      1.03 M
-www.922928.de:5888     1.03 M
+j1900.silicaite.com:58888 1.02 M
 j1900.silicaite.top:58888 1.02 M
-49.71.188.6:4022       1.02 M
-njbobo.com:4022        1.02 M
+58.212.158.88:4022     1.02 M
+www.922928.de:5888     1.01 M
+ali.wxj520.top:8188    1017.67 k
+www.huijie5421.cn:8800 999.83 k
+st.dhdasheng.cn:8188   991.01 k
+49.71.188.6:4022       979.56 k
+www.yzddy.top:8800     969.40 k
+xurishangcheng.top:10888 969.07 k
 ---------------------------
 江苏电信 测试完成，生成可用文件：'txt/江苏电信.txt'
