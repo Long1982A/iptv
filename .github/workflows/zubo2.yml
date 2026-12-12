@@ -3,11 +3,10 @@ name: zubo2
 on:
   schedule:
     # GitHub cron 一律按 UTC 计算（与环境里的 TZ 无关）
-    # 北京 8:00  = UTC 00:00
-    # 北京 17:00 = UTC 09:00
+    # 北京 6:00 = UTC 22:00（前一天）
+    # 排在 zubo（北京 3:00）之后：用 zubo 扫到的新 IP 生成列表，每天一次
     # 改 cron 行也可强制 GitHub 重新注册 fork 仓库的定时任务
-    - cron: '0 0 * * *'   # UTC 00:00 = 北京 08:00
-    - cron: '0 9 * * *'   # UTC 09:00 = 北京 17:00
+    - cron: '0 22 * * *'   # UTC 22:00 = 北京 06:00
   workflow_dispatch:
 
 jobs:
@@ -62,4 +61,8 @@ jobs:
           git add -A
           git diff --cached --quiet && echo "无变化" && exit 0
           git commit -m "更新组播源 $(date +'%Y-%m-%d %H:%M:%S')"
-          git push
+          # 【新增】推送前先变基到远程最新，避免 zubo 刚推的新提交/手动改动
+          # 导致本地落后、push 被拒（exit code 1）的问题。
+          # zubo2 只写 txt/ 与组播_*，与 zubo 写的 ip/ 不重叠，rebase 一般能自动完成。
+          git pull --rebase origin main
+          git push origin HEAD:main
