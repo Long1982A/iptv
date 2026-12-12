@@ -2,10 +2,10 @@ name: zubo
 
 on:
   schedule:
-    # GitHub cron 按 UTC 计算。北京 6:00 = UTC 22:00
-    # 特意排在 zubo2（北京 8:00）之前：先扫新 IP，zubo2 再用新 IP 生成列表
+    # GitHub cron 按 UTC 计算。北京 3:00 = UTC 19:00（前一天）
+    # 特意排在 zubo2（北京 6:00）之前：先扫新 IP，zubo2 再用新 IP 生成列表
     # 改动 cron 行也可强制 GitHub 重新注册 fork 的定时任务
-    - cron: '0 22 * * *'   # UTC 22:00 = 北京 06:00
+    - cron: '0 19 * * *'   # UTC 19:00 = 北京 03:00
   workflow_dispatch:
 
 jobs:
