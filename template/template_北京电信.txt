@@ -15,7 +15,7 @@ BRTV纪实科教,http://ipipip/rtp/225.1.8.105:8002
 BRTV纪实科教,http://ipipip/rtp/225.1.8.123:8002
 BRTV财经,http://ipipip/rtp/225.1.8.106:8002
 BRTV财经,http://ipipip/rtp/225.1.8.125:8002
-求索纪录,http://ipipip/rtp/225.1.8.138:8002
+求索纪录4K,http://ipipip/rtp/225.1.8.138:8002
 北京重温经典,http://ipipip/rtp/225.1.8.205:8002
 北京重温经典,http://ipipip/rtp/225.1.8.39:8002
 北京IPTV4K超清,http://ipipip/rtp/225.1.8.211:8002
