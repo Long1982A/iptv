@@ -15,6 +15,9 @@ BRTV纪实科教,http://ipipip/rtp/225.1.8.105:8002
 BRTV纪实科教,http://ipipip/rtp/225.1.8.123:8002
 BRTV财经,http://ipipip/rtp/225.1.8.106:8002
 BRTV财经,http://ipipip/rtp/225.1.8.125:8002
+求索纪录,http://ipipip/rtp/225.1.8.138:8002
+北京重温经典,http://ipipip/rtp/225.1.8.205:8002
+北京重温经典,http://ipipip/rtp/225.1.8.39:8002
 北京IPTV4K超清,http://ipipip/rtp/225.1.8.211:8002
 北京淘BABY,http://ipipip/rtp/225.1.8.36:8002
 北京淘剧场,http://ipipip/rtp/225.1.8.37:8002
@@ -135,9 +138,6 @@ CHC动作电影,http://ipipip/rtp/225.1.8.134:8002
 睛彩竞技,http://ipipip/rtp/225.1.8.209:8002
 睛彩篮球,http://ipipip/rtp/225.1.8.212:8002
 睛彩青少,http://ipipip/rtp/225.1.8.214:8002
-求索纪录,http://ipipip/rtp/225.1.8.138:8002
-重温经典,http://ipipip/rtp/225.1.8.205:8002
-重温经典,http://ipipip/rtp/225.1.8.39:8002
 金鹰卡通,http://ipipip/rtp/225.1.8.163:9252
 金鹰纪实,http://ipipip/rtp/225.1.8.31:8156
 中国交通,http://ipipip/rtp/225.1.8.208:8002
