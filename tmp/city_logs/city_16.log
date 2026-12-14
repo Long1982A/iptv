@@ -1,37 +1,36 @@
 ======== 开始检索 北京联通 ========
 从 'ip/北京联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 18 个,开始测速（并发 5）······
+连接成功 17 个,开始测速（并发 5）······
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] 111.196.134.194:20000  ->  34.17 k
-[测速] 123.118.61.80:8686  ->  830.93 k
-[测速] guoxue7.3322.org:57022  ->  893.23 k
-[测速] fnos.cgproxy.cn:4022  ->  674.29 k
-[测速] 6.triq.cc:8012  ->  829.24 k
-[测速] home.zgnc.fun:8821  ->  1.06 M
+[测速] 123.118.61.80:8686  ->  941.38 k
+[测速] fnos.cgproxy.cn:4022  ->  795.09 k
+[测速] 6.triq.cc:8012  ->  947.23 k
+[测速] guoxue7.3322.org:57022  ->  114.47 k
+[测速] home.zgnc.fun:8821  ->  1.03 M
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] home.zgnc.fun:8824  ->  1.06 M
-[测速] naslmd2.myqnapcloud.com:4022  ->  61.72 k
+[测速] home.zgnc.fun:8824  ->  1.12 M
+[测速] naslmd2.myqnapcloud.com:4022  ->  45.01 k
+[测速] superpostmail.3322.org:1193  ->  944.77 k
+[测速] rt.096096.xyz:61612  ->  909.96 k
 [测速] qqdwtypm.f3322.org:64022  ->  0.00 B
-[测速] rt.096096.xyz:61612  ->  892.58 k
-[测速] superpostmail.3322.org:1193  ->  869.23 k
-[测速] triq.cc:8012  ->  860.42 k
-[测速] www.49156116.xyz:23234  ->  888.03 k
-[测速] www.ljun.cc:4022  ->  838.10 k
-[测速] www.photoby.us:28012  ->  930.96 k
-测速完成，共 18 条结果。
+[测速] triq.cc:8012  ->  850.40 k
+[测速] www.49156116.xyz:23234  ->  888.89 k
+[测速] www.ljun.cc:4022  ->  942.64 k
+[测速] www.photoby.us:28012  ->  940.26 k
+测速完成，共 17 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8824     1.06 M
-home.zgnc.fun:8821     1.06 M
-www.photoby.us:28012   930.96 k
-guoxue7.3322.org:57022 893.23 k
-rt.096096.xyz:61612    892.58 k
-www.49156116.xyz:23234 888.03 k
-superpostmail.3322.org:1193 869.23 k
-triq.cc:8012           860.42 k
-www.ljun.cc:4022       838.10 k
-123.118.61.80:8686     830.93 k
+home.zgnc.fun:8824     1.12 M
+home.zgnc.fun:8821     1.03 M
+6.triq.cc:8012         947.23 k
+superpostmail.3322.org:1193 944.77 k
+www.ljun.cc:4022       942.64 k
+123.118.61.80:8686     941.38 k
+www.photoby.us:28012   940.26 k
+rt.096096.xyz:61612    909.96 k
+www.49156116.xyz:23234 888.89 k
+triq.cc:8012           850.40 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'
