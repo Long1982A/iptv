@@ -3,7 +3,7 @@
 淘电影,http://111.196.134.194:20000/rtp/239.3.1.250:8001
 淘娱乐,http://111.196.134.194:20000/rtp/239.3.1.100:8001
 淘Baby,http://111.196.134.194:20000/rtp/239.3.1.238:8001
-重温经典,http://111.196.134.194:20000/rtp/239.3.1.25:8001
+北京重温经典,http://111.196.134.194:20000/rtp/239.3.1.25:8001
 房山电视台,http://111.196.134.194:20000/rtp/239.3.1.96:8001
 北京朝阳,http://111.196.134.194:20000/rtp/239.3.1.163:8001
 密云电视台,http://111.196.134.194:20000/rtp/239.3.1.154:8001
@@ -173,7 +173,7 @@ CGTN 俄语高清,http://111.196.134.194:20000/rtp/239.3.1.220:4220
 淘电影,http://123.118.61.80:8686/rtp/239.3.1.250:8001
 淘娱乐,http://123.118.61.80:8686/rtp/239.3.1.100:8001
 淘Baby,http://123.118.61.80:8686/rtp/239.3.1.238:8001
-重温经典,http://123.118.61.80:8686/rtp/239.3.1.25:8001
+北京重温经典,http://123.118.61.80:8686/rtp/239.3.1.25:8001
 房山电视台,http://123.118.61.80:8686/rtp/239.3.1.96:8001
 北京朝阳,http://123.118.61.80:8686/rtp/239.3.1.163:8001
 密云电视台,http://123.118.61.80:8686/rtp/239.3.1.154:8001
@@ -343,7 +343,7 @@ CGTN 俄语高清,http://123.118.61.80:8686/rtp/239.3.1.220:4220
 淘电影,http://6.triq.cc:8012/rtp/239.3.1.250:8001
 淘娱乐,http://6.triq.cc:8012/rtp/239.3.1.100:8001
 淘Baby,http://6.triq.cc:8012/rtp/239.3.1.238:8001
-重温经典,http://6.triq.cc:8012/rtp/239.3.1.25:8001
+北京重温经典,http://6.triq.cc:8012/rtp/239.3.1.25:8001
 房山电视台,http://6.triq.cc:8012/rtp/239.3.1.96:8001
 北京朝阳,http://6.triq.cc:8012/rtp/239.3.1.163:8001
 密云电视台,http://6.triq.cc:8012/rtp/239.3.1.154:8001
@@ -513,7 +513,7 @@ CGTN 俄语高清,http://6.triq.cc:8012/rtp/239.3.1.220:4220
 淘电影,http://fnos.cgproxy.cn:4022/rtp/239.3.1.250:8001
 淘娱乐,http://fnos.cgproxy.cn:4022/rtp/239.3.1.100:8001
 淘Baby,http://fnos.cgproxy.cn:4022/rtp/239.3.1.238:8001
-重温经典,http://fnos.cgproxy.cn:4022/rtp/239.3.1.25:8001
+北京重温经典,http://fnos.cgproxy.cn:4022/rtp/239.3.1.25:8001
 房山电视台,http://fnos.cgproxy.cn:4022/rtp/239.3.1.96:8001
 北京朝阳,http://fnos.cgproxy.cn:4022/rtp/239.3.1.163:8001
 密云电视台,http://fnos.cgproxy.cn:4022/rtp/239.3.1.154:8001
@@ -683,7 +683,7 @@ CGTN 俄语高清,http://fnos.cgproxy.cn:4022/rtp/239.3.1.220:4220
 淘电影,http://guoxue.synology.me:57022/rtp/239.3.1.250:8001
 淘娱乐,http://guoxue.synology.me:57022/rtp/239.3.1.100:8001
 淘Baby,http://guoxue.synology.me:57022/rtp/239.3.1.238:8001
-重温经典,http://guoxue.synology.me:57022/rtp/239.3.1.25:8001
+北京重温经典,http://guoxue.synology.me:57022/rtp/239.3.1.25:8001
 房山电视台,http://guoxue.synology.me:57022/rtp/239.3.1.96:8001
 北京朝阳,http://guoxue.synology.me:57022/rtp/239.3.1.163:8001
 密云电视台,http://guoxue.synology.me:57022/rtp/239.3.1.154:8001
@@ -853,7 +853,7 @@ CGTN 俄语高清,http://guoxue.synology.me:57022/rtp/239.3.1.220:4220
 淘电影,http://guoxue7.3322.org:57022/rtp/239.3.1.250:8001
 淘娱乐,http://guoxue7.3322.org:57022/rtp/239.3.1.100:8001
 淘Baby,http://guoxue7.3322.org:57022/rtp/239.3.1.238:8001
-重温经典,http://guoxue7.3322.org:57022/rtp/239.3.1.25:8001
+北京重温经典,http://guoxue7.3322.org:57022/rtp/239.3.1.25:8001
 房山电视台,http://guoxue7.3322.org:57022/rtp/239.3.1.96:8001
 北京朝阳,http://guoxue7.3322.org:57022/rtp/239.3.1.163:8001
 密云电视台,http://guoxue7.3322.org:57022/rtp/239.3.1.154:8001
@@ -1023,7 +1023,7 @@ CGTN 俄语高清,http://guoxue7.3322.org:57022/rtp/239.3.1.220:4220
 淘电影,http://guoxue7.xicp.net:57022/rtp/239.3.1.250:8001
 淘娱乐,http://guoxue7.xicp.net:57022/rtp/239.3.1.100:8001
 淘Baby,http://guoxue7.xicp.net:57022/rtp/239.3.1.238:8001
-重温经典,http://guoxue7.xicp.net:57022/rtp/239.3.1.25:8001
+北京重温经典,http://guoxue7.xicp.net:57022/rtp/239.3.1.25:8001
 房山电视台,http://guoxue7.xicp.net:57022/rtp/239.3.1.96:8001
 北京朝阳,http://guoxue7.xicp.net:57022/rtp/239.3.1.163:8001
 密云电视台,http://guoxue7.xicp.net:57022/rtp/239.3.1.154:8001
@@ -1193,7 +1193,7 @@ CGTN 俄语高清,http://guoxue7.xicp.net:57022/rtp/239.3.1.220:4220
 淘电影,http://happylive.asuscomm.com:8888/rtp/239.3.1.250:8001
 淘娱乐,http://happylive.asuscomm.com:8888/rtp/239.3.1.100:8001
 淘Baby,http://happylive.asuscomm.com:8888/rtp/239.3.1.238:8001
-重温经典,http://happylive.asuscomm.com:8888/rtp/239.3.1.25:8001
+北京重温经典,http://happylive.asuscomm.com:8888/rtp/239.3.1.25:8001
 房山电视台,http://happylive.asuscomm.com:8888/rtp/239.3.1.96:8001
 北京朝阳,http://happylive.asuscomm.com:8888/rtp/239.3.1.163:8001
 密云电视台,http://happylive.asuscomm.com:8888/rtp/239.3.1.154:8001
@@ -1363,7 +1363,7 @@ CGTN 俄语高清,http://happylive.asuscomm.com:8888/rtp/239.3.1.220:4220
 淘电影,http://home.zgnc.fun:8821/rtp/239.3.1.250:8001
 淘娱乐,http://home.zgnc.fun:8821/rtp/239.3.1.100:8001
 淘Baby,http://home.zgnc.fun:8821/rtp/239.3.1.238:8001
-重温经典,http://home.zgnc.fun:8821/rtp/239.3.1.25:8001
+北京重温经典,http://home.zgnc.fun:8821/rtp/239.3.1.25:8001
 房山电视台,http://home.zgnc.fun:8821/rtp/239.3.1.96:8001
 北京朝阳,http://home.zgnc.fun:8821/rtp/239.3.1.163:8001
 密云电视台,http://home.zgnc.fun:8821/rtp/239.3.1.154:8001
@@ -1533,7 +1533,7 @@ CGTN 俄语高清,http://home.zgnc.fun:8821/rtp/239.3.1.220:4220
 淘电影,http://home.zgnc.fun:8824/rtp/239.3.1.250:8001
 淘娱乐,http://home.zgnc.fun:8824/rtp/239.3.1.100:8001
 淘Baby,http://home.zgnc.fun:8824/rtp/239.3.1.238:8001
-重温经典,http://home.zgnc.fun:8824/rtp/239.3.1.25:8001
+北京重温经典,http://home.zgnc.fun:8824/rtp/239.3.1.25:8001
 房山电视台,http://home.zgnc.fun:8824/rtp/239.3.1.96:8001
 北京朝阳,http://home.zgnc.fun:8824/rtp/239.3.1.163:8001
 密云电视台,http://home.zgnc.fun:8824/rtp/239.3.1.154:8001
@@ -1703,7 +1703,7 @@ CGTN 俄语高清,http://home.zgnc.fun:8824/rtp/239.3.1.220:4220
 淘电影,http://jf.pispro.com:8888/rtp/239.3.1.250:8001
 淘娱乐,http://jf.pispro.com:8888/rtp/239.3.1.100:8001
 淘Baby,http://jf.pispro.com:8888/rtp/239.3.1.238:8001
-重温经典,http://jf.pispro.com:8888/rtp/239.3.1.25:8001
+北京重温经典,http://jf.pispro.com:8888/rtp/239.3.1.25:8001
 房山电视台,http://jf.pispro.com:8888/rtp/239.3.1.96:8001
 北京朝阳,http://jf.pispro.com:8888/rtp/239.3.1.163:8001
 密云电视台,http://jf.pispro.com:8888/rtp/239.3.1.154:8001
@@ -1873,7 +1873,7 @@ CGTN 俄语高清,http://jf.pispro.com:8888/rtp/239.3.1.220:4220
 淘电影,http://n2.192372.xyz:8888/rtp/239.3.1.250:8001
 淘娱乐,http://n2.192372.xyz:8888/rtp/239.3.1.100:8001
 淘Baby,http://n2.192372.xyz:8888/rtp/239.3.1.238:8001
-重温经典,http://n2.192372.xyz:8888/rtp/239.3.1.25:8001
+北京重温经典,http://n2.192372.xyz:8888/rtp/239.3.1.25:8001
 房山电视台,http://n2.192372.xyz:8888/rtp/239.3.1.96:8001
 北京朝阳,http://n2.192372.xyz:8888/rtp/239.3.1.163:8001
 密云电视台,http://n2.192372.xyz:8888/rtp/239.3.1.154:8001
@@ -2043,7 +2043,7 @@ CGTN 俄语高清,http://n2.192372.xyz:8888/rtp/239.3.1.220:4220
 淘电影,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.250:8001
 淘娱乐,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.100:8001
 淘Baby,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.238:8001
-重温经典,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.25:8001
+北京重温经典,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.25:8001
 房山电视台,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.96:8001
 北京朝阳,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.163:8001
 密云电视台,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.154:8001
@@ -2213,7 +2213,7 @@ CGTN 俄语高清,http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.220:4220
 淘电影,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.250:8001
 淘娱乐,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.100:8001
 淘Baby,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.238:8001
-重温经典,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.25:8001
+北京重温经典,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.25:8001
 房山电视台,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.96:8001
 北京朝阳,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.163:8001
 密云电视台,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.154:8001
@@ -2383,7 +2383,7 @@ CGTN 俄语高清,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.220:4220
 淘电影,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.250:8001
 淘娱乐,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.100:8001
 淘Baby,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.238:8001
-重温经典,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.25:8001
+北京重温经典,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.25:8001
 房山电视台,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.96:8001
 北京朝阳,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.163:8001
 密云电视台,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.154:8001
@@ -2553,7 +2553,7 @@ CGTN 俄语高清,http://qqdwtypm3.xicp.net:64022/rtp/239.3.1.220:4220
 淘电影,http://rt.096096.xyz:61612/rtp/239.3.1.250:8001
 淘娱乐,http://rt.096096.xyz:61612/rtp/239.3.1.100:8001
 淘Baby,http://rt.096096.xyz:61612/rtp/239.3.1.238:8001
-重温经典,http://rt.096096.xyz:61612/rtp/239.3.1.25:8001
+北京重温经典,http://rt.096096.xyz:61612/rtp/239.3.1.25:8001
 房山电视台,http://rt.096096.xyz:61612/rtp/239.3.1.96:8001
 北京朝阳,http://rt.096096.xyz:61612/rtp/239.3.1.163:8001
 密云电视台,http://rt.096096.xyz:61612/rtp/239.3.1.154:8001
@@ -2723,7 +2723,7 @@ CGTN 俄语高清,http://rt.096096.xyz:61612/rtp/239.3.1.220:4220
 淘电影,http://superpostmail.3322.org:1193/rtp/239.3.1.250:8001
 淘娱乐,http://superpostmail.3322.org:1193/rtp/239.3.1.100:8001
 淘Baby,http://superpostmail.3322.org:1193/rtp/239.3.1.238:8001
-重温经典,http://superpostmail.3322.org:1193/rtp/239.3.1.25:8001
+北京重温经典,http://superpostmail.3322.org:1193/rtp/239.3.1.25:8001
 房山电视台,http://superpostmail.3322.org:1193/rtp/239.3.1.96:8001
 北京朝阳,http://superpostmail.3322.org:1193/rtp/239.3.1.163:8001
 密云电视台,http://superpostmail.3322.org:1193/rtp/239.3.1.154:8001
@@ -2893,7 +2893,7 @@ CGTN 俄语高清,http://superpostmail.3322.org:1193/rtp/239.3.1.220:4220
 淘电影,http://thomastian.duckdns.org:8012/rtp/239.3.1.250:8001
 淘娱乐,http://thomastian.duckdns.org:8012/rtp/239.3.1.100:8001
 淘Baby,http://thomastian.duckdns.org:8012/rtp/239.3.1.238:8001
-重温经典,http://thomastian.duckdns.org:8012/rtp/239.3.1.25:8001
+北京重温经典,http://thomastian.duckdns.org:8012/rtp/239.3.1.25:8001
 房山电视台,http://thomastian.duckdns.org:8012/rtp/239.3.1.96:8001
 北京朝阳,http://thomastian.duckdns.org:8012/rtp/239.3.1.163:8001
 密云电视台,http://thomastian.duckdns.org:8012/rtp/239.3.1.154:8001
@@ -3063,7 +3063,7 @@ CGTN 俄语高清,http://thomastian.duckdns.org:8012/rtp/239.3.1.220:4220
 淘电影,http://triq.cc:8012/rtp/239.3.1.250:8001
 淘娱乐,http://triq.cc:8012/rtp/239.3.1.100:8001
 淘Baby,http://triq.cc:8012/rtp/239.3.1.238:8001
-重温经典,http://triq.cc:8012/rtp/239.3.1.25:8001
+北京重温经典,http://triq.cc:8012/rtp/239.3.1.25:8001
 房山电视台,http://triq.cc:8012/rtp/239.3.1.96:8001
 北京朝阳,http://triq.cc:8012/rtp/239.3.1.163:8001
 密云电视台,http://triq.cc:8012/rtp/239.3.1.154:8001
@@ -3233,7 +3233,7 @@ CGTN 俄语高清,http://triq.cc:8012/rtp/239.3.1.220:4220
 淘电影,http://wuyanjiang.cn:8012/rtp/239.3.1.250:8001
 淘娱乐,http://wuyanjiang.cn:8012/rtp/239.3.1.100:8001
 淘Baby,http://wuyanjiang.cn:8012/rtp/239.3.1.238:8001
-重温经典,http://wuyanjiang.cn:8012/rtp/239.3.1.25:8001
+北京重温经典,http://wuyanjiang.cn:8012/rtp/239.3.1.25:8001
 房山电视台,http://wuyanjiang.cn:8012/rtp/239.3.1.96:8001
 北京朝阳,http://wuyanjiang.cn:8012/rtp/239.3.1.163:8001
 密云电视台,http://wuyanjiang.cn:8012/rtp/239.3.1.154:8001
@@ -3403,7 +3403,7 @@ CGTN 俄语高清,http://wuyanjiang.cn:8012/rtp/239.3.1.220:4220
 淘电影,http://www.49156116.xyz:23234/rtp/239.3.1.250:8001
 淘娱乐,http://www.49156116.xyz:23234/rtp/239.3.1.100:8001
 淘Baby,http://www.49156116.xyz:23234/rtp/239.3.1.238:8001
-重温经典,http://www.49156116.xyz:23234/rtp/239.3.1.25:8001
+北京重温经典,http://www.49156116.xyz:23234/rtp/239.3.1.25:8001
 房山电视台,http://www.49156116.xyz:23234/rtp/239.3.1.96:8001
 北京朝阳,http://www.49156116.xyz:23234/rtp/239.3.1.163:8001
 密云电视台,http://www.49156116.xyz:23234/rtp/239.3.1.154:8001
@@ -3573,7 +3573,7 @@ CGTN 俄语高清,http://www.49156116.xyz:23234/rtp/239.3.1.220:4220
 淘电影,http://www.ljun.cc:4022/rtp/239.3.1.250:8001
 淘娱乐,http://www.ljun.cc:4022/rtp/239.3.1.100:8001
 淘Baby,http://www.ljun.cc:4022/rtp/239.3.1.238:8001
-重温经典,http://www.ljun.cc:4022/rtp/239.3.1.25:8001
+北京重温经典,http://www.ljun.cc:4022/rtp/239.3.1.25:8001
 房山电视台,http://www.ljun.cc:4022/rtp/239.3.1.96:8001
 北京朝阳,http://www.ljun.cc:4022/rtp/239.3.1.163:8001
 密云电视台,http://www.ljun.cc:4022/rtp/239.3.1.154:8001
@@ -3743,7 +3743,7 @@ CGTN 俄语高清,http://www.ljun.cc:4022/rtp/239.3.1.220:4220
 淘电影,http://www.mxmy.net:8888/rtp/239.3.1.250:8001
 淘娱乐,http://www.mxmy.net:8888/rtp/239.3.1.100:8001
 淘Baby,http://www.mxmy.net:8888/rtp/239.3.1.238:8001
-重温经典,http://www.mxmy.net:8888/rtp/239.3.1.25:8001
+北京重温经典,http://www.mxmy.net:8888/rtp/239.3.1.25:8001
 房山电视台,http://www.mxmy.net:8888/rtp/239.3.1.96:8001
 北京朝阳,http://www.mxmy.net:8888/rtp/239.3.1.163:8001
 密云电视台,http://www.mxmy.net:8888/rtp/239.3.1.154:8001
@@ -3913,7 +3913,7 @@ CGTN 俄语高清,http://www.mxmy.net:8888/rtp/239.3.1.220:4220
 淘电影,http://www.photoby.us:28012/rtp/239.3.1.250:8001
 淘娱乐,http://www.photoby.us:28012/rtp/239.3.1.100:8001
 淘Baby,http://www.photoby.us:28012/rtp/239.3.1.238:8001
-重温经典,http://www.photoby.us:28012/rtp/239.3.1.25:8001
+北京重温经典,http://www.photoby.us:28012/rtp/239.3.1.25:8001
 房山电视台,http://www.photoby.us:28012/rtp/239.3.1.96:8001
 北京朝阳,http://www.photoby.us:28012/rtp/239.3.1.163:8001
 密云电视台,http://www.photoby.us:28012/rtp/239.3.1.154:8001
@@ -4083,7 +4083,7 @@ CGTN 俄语高清,http://www.photoby.us:28012/rtp/239.3.1.220:4220
 淘电影,http://www.xiongnas.top:8888/rtp/239.3.1.250:8001
 淘娱乐,http://www.xiongnas.top:8888/rtp/239.3.1.100:8001
 淘Baby,http://www.xiongnas.top:8888/rtp/239.3.1.238:8001
-重温经典,http://www.xiongnas.top:8888/rtp/239.3.1.25:8001
+北京重温经典,http://www.xiongnas.top:8888/rtp/239.3.1.25:8001
 房山电视台,http://www.xiongnas.top:8888/rtp/239.3.1.96:8001
 北京朝阳,http://www.xiongnas.top:8888/rtp/239.3.1.163:8001
 密云电视台,http://www.xiongnas.top:8888/rtp/239.3.1.154:8001
