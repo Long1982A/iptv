@@ -19,6 +19,11 @@
 盘锦都市,http://itv.ghwxhouse.com:8089/rtp/232.0.0.183:1234
 爱上4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.187:1234
 欢笑剧场4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.98:1234
+辽宁卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.120:1234
+天津卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.112:1234
+重庆卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.103:1234
+江西卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.65:1234
+贵州卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.36:1234
 北京卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.20:1234
 广东卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.23:1234
 深圳卫视4K,http://itv.ghwxhouse.com:8089/rtp/232.0.0.44:1234
@@ -184,6 +189,11 @@ IPTV5＋(轮播),http://itv.ghwxhouse.com:8089/rtp/232.0.0.119:1234
 盘锦都市,http://101.wifi98.com:9001/rtp/232.0.0.183:1234
 爱上4K,http://101.wifi98.com:9001/rtp/232.0.0.187:1234
 欢笑剧场4K,http://101.wifi98.com:9001/rtp/232.0.0.98:1234
+辽宁卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.120:1234
+天津卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.112:1234
+重庆卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.103:1234
+江西卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.65:1234
+贵州卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.36:1234
 北京卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.20:1234
 广东卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.23:1234
 深圳卫视4K,http://101.wifi98.com:9001/rtp/232.0.0.44:1234
@@ -349,6 +359,11 @@ IPTV5＋(轮播),http://101.wifi98.com:9001/rtp/232.0.0.119:1234
 盘锦都市,http://101.wifi98.com:9002/rtp/232.0.0.183:1234
 爱上4K,http://101.wifi98.com:9002/rtp/232.0.0.187:1234
 欢笑剧场4K,http://101.wifi98.com:9002/rtp/232.0.0.98:1234
+辽宁卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.120:1234
+天津卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.112:1234
+重庆卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.103:1234
+江西卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.65:1234
+贵州卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.36:1234
 北京卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.20:1234
 广东卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.23:1234
 深圳卫视4K,http://101.wifi98.com:9002/rtp/232.0.0.44:1234
