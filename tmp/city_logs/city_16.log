@@ -4,34 +4,34 @@
 连接成功 18 个,开始测速（并发 5）······
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] fnos.cgproxy.cn:4022  ->  774.62 k
-[测速] 111.196.133.116:20000  ->  736.54 k
-[测速] 6.triq.cc:8012  ->  881.40 k
-[测速] guoxue7.3322.org:57022  ->  944.05 k
-[测速] 123.118.59.161:8686  ->  878.39 k
-[测速] qqdwtypm.f3322.org:64022  ->  0.00 B
+[测速] fnos.cgproxy.cn:4022  ->  877.92 k
+[测速] 123.118.52.88:8686  ->  949.07 k
+[测速] 6.triq.cc:8012  ->  950.08 k
+[测速] guoxue7.3322.org:57022  ->  867.17 k
+[测速] 111.196.133.116:20000  ->  935.48 k
+[测速] home.zgnc.fun:8821  ->  1.04 M
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] home.zgnc.fun:8821  ->  1.06 M
-[测速] home.zgnc.fun:8824  ->  1.03 M
-[测速] naslmd2.myqnapcloud.com:4022  ->  440.82 k
-[测速] superpostmail.3322.org:1193  ->  882.25 k
-[测速] rt.096096.xyz:61612  ->  878.14 k
-[测速] triq.cc:8012  ->  878.72 k
-[测速] www.49156116.xyz:23234  ->  920.64 k
-[测速] www.ljun.cc:4022  ->  842.97 k
-[测速] www.photoby.us:28012  ->  906.26 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  827.65 k
+[测速] home.zgnc.fun:8824  ->  1.02 M
+[测速] qqdwtypm.f3322.org:64022  ->  0.00 B
+[测速] rt.096096.xyz:61612  ->  950.29 k
+[测速] superpostmail.3322.org:1193  ->  933.75 k
+[测速] triq.cc:8012  ->  940.89 k
+[测速] www.ljun.cc:4022  ->  954.42 k
+[测速] www.49156116.xyz:23234  ->  950.93 k
+[测速] www.photoby.us:28012  ->  949.14 k
 测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8821     1.06 M
-home.zgnc.fun:8824     1.03 M
-guoxue7.3322.org:57022 944.05 k
-www.49156116.xyz:23234 920.64 k
-www.photoby.us:28012   906.26 k
-superpostmail.3322.org:1193 882.25 k
-6.triq.cc:8012         881.40 k
-triq.cc:8012           878.72 k
-123.118.59.161:8686    878.39 k
-rt.096096.xyz:61612    878.14 k
+home.zgnc.fun:8821     1.04 M
+home.zgnc.fun:8824     1.02 M
+www.ljun.cc:4022       954.42 k
+www.49156116.xyz:23234 950.93 k
+rt.096096.xyz:61612    950.29 k
+6.triq.cc:8012         950.08 k
+www.photoby.us:28012   949.14 k
+123.118.52.88:8686     949.07 k
+triq.cc:8012           940.89 k
+111.196.133.116:20000  935.48 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'
