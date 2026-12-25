@@ -1,98 +1,372 @@
-CCTV-1 综合,http://ipipip/rtp/239.33.5.2:22580
-CCTV-2 财经,http://ipipip/rtp/239.33.5.3:22590
-CCTV-3 综艺,http://ipipip/rtp/239.33.5.4:22600
-CCTV-4 中文国际,http://ipipip/rtp/239.33.5.40:22960
-CCTV-4-欧洲,http://ipipip/rtp/239.33.4.223:22230
-CCTV-4-美洲,http://ipipip/rtp/239.33.4.224:22240
-CCTV-5 体育,http://ipipip/rtp/239.33.5.5:22610
-CCTV-5+,http://ipipip/rtp/239.33.5.6:22620
-CCTV-6 电影,http://ipipip/rtp/239.33.5.7:22630
-CCTV-7 国防军事,http://ipipip/rtp/239.33.5.73:23290
-CCTV-8 电视剧,http://ipipip/rtp/239.33.5.9:22650
-CCTV-9 纪录,http://ipipip/rtp/239.33.5.10:22660
-CCTV-10 科教,http://ipipip/rtp/239.33.5.11:22670
-CCTV-11 戏曲,http://ipipip/rtp/239.33.4.11:20110
-CCTV-12 社会与法,http://ipipip/rtp/239.33.5.12:22680
-CCTV-13 新闻,http://ipipip/rtp/239.33.4.13:20130
-CCTV-14 少儿,http://ipipip/rtp/239.33.5.13:22690
-CCTV-15 音乐,http://ipipip/rtp/239.33.4.15:20150
-CCTV-16 奥林匹克,http://ipipip/rtp/239.33.4.211:22110
-CCTV-16 奥林匹克,http://ipipip/rtp/239.33.5.102:23580
-CCTV-17 农业农村,http://ipipip/rtp/239.33.5.8:22640
-CETV1,http://ipipip/rtp/239.33.5.45:23010
-CETV4,http://ipipip/rtp/239.33.4.220:22200
-CGTN,http://ipipip/rtp/239.33.5.43:22990
-CGTN俄语,http://ipipip/rtp/239.33.4.228:22280
-CGTN法语,http://ipipip/rtp/239.33.4.226:22260
-CGTN西语,http://ipipip/rtp/239.33.4.225:22250
-CGTN阿语,http://ipipip/rtp/239.33.4.227:22270
-CGTN纪录,http://ipipip/rtp/239.33.5.44:23000
-BRTV卡酷少儿,http://ipipip/rtp/239.33.4.240:22400
-BRTV纪实科教,http://ipipip/rtp/239.33.5.25:22810
-CCTV世界地理,http://ipipip/rtp/239.33.4.91:2091
-CCTV世界地理,http://ipipip/rtp/239.33.4.91:20910
-CCTV兵器科技,http://ipipip/rtp/239.33.4.125:21250
-CCTV央视台球,http://ipipip/rtp/239.33.4.126:21260
-CCTV央视文化精品,http://ipipip/rtp/239.33.4.95:20950
-CCTV女性时尚,http://ipipip/rtp/239.33.4.97:20970
-CCTV怀旧剧场,http://ipipip/rtp/239.33.4.93:20930
-CCTV第一剧场,http://ipipip/rtp/239.33.4.90:20900
-CCTV风云剧场,http://ipipip/rtp/239.33.4.92:20920
-CCTV风云足球,http://ipipip/rtp/239.33.4.89:20890
-CCTV风云音乐,http://ipipip/rtp/239.33.4.94:20940
-CCTV高尔夫网球,http://ipipip/rtp/239.33.5.88:23440
-CHC动作电影,http://ipipip/rtp/239.33.4.207:22070
-CHC家庭影院,http://ipipip/rtp/239.33.4.210:22100
-CHC高清电影,http://ipipip/rtp/239.33.4.209:22090
-东南卫视,http://ipipip/rtp/239.33.5.55:23110
-东方卫视,http://ipipip/rtp/239.33.5.24:22800
-乐游,http://ipipip/rtp/239.33.5.96:23520
-云南卫视,http://ipipip/rtp/239.33.4.219:22190
-动漫秀场,http://ipipip/rtp/239.33.5.93:23490
-北京卫视,http://ipipip/rtp/239.33.5.21:22770
-厦门卫视,http://ipipip/rtp/239.33.4.56:20560
-吉林卫视,http://ipipip/rtp/239.33.5.72:23280
-四川卫视,http://ipipip/rtp/239.33.5.42:22980
-天津卫视,http://ipipip/rtp/239.33.5.22:22780
-安徽卫视,http://ipipip/rtp/239.33.5.16:22720
-家庭理财,http://ipipip/rtp/239.33.4.24:20240
-山东卫视,http://ipipip/rtp/239.33.5.18:22740
-广东卫视,http://ipipip/rtp/239.33.5.19:22750
-广西卫视,http://ipipip/rtp/239.33.4.215:22150
-快乐垂钓,http://ipipip/rtp/239.33.5.69:23250
-文物宝库,http://ipipip/rtp/239.33.4.214:22140
-梨园频道,http://ipipip/rtp/239.33.4.212:22120
-多彩文体,http://ipipip/rtp/239.33.5.97:23530
-武术世界,http://ipipip/rtp/239.33.4.213:22130
-江苏卫视,http://ipipip/rtp/239.33.5.52:23080
-江西卫视,http://ipipip/rtp/239.33.4.216:22160
-沈阳新闻综合,http://ipipip/rtp/239.33.4.123:21230
-河北卫视,http://ipipip/rtp/239.33.4.217:22170
-河南卫视,http://ipipip/rtp/239.33.4.218:22180
-法治天地,http://ipipip/rtp/239.33.5.89:23450
-浙江卫视,http://ipipip/rtp/239.33.5.51:23070
-海南卫视,http://ipipip/rtp/239.33.5.74:23300
-深圳卫视,http://ipipip/rtp/239.33.5.20:22760
-游戏风云,http://ipipip/rtp/239.33.5.92:23480
-湖北卫视,http://ipipip/rtp/239.33.5.17:22730
-湖南卫视,http://ipipip/rtp/239.33.5.15:22710
-生活时尚,http://ipipip/rtp/239.33.5.91:23470
-证券服务,http://ipipip/rtp/239.33.4.222:22220
-贵州卫视,http://ipipip/rtp/239.33.5.71:23270
-辽宁体育休闲,http://ipipip/rtp/239.33.4.237:22370
-辽宁公共,http://ipipip/rtp/239.33.4.122:21220
-辽宁北方,http://ipipip/rtp/239.33.5.202:24580
+辽宁卫视,http://ipipip/udp/239.33.1.1:22570
+辽宁卫视,http://ipipip/rtp/239.33.3.1:22570
 辽宁卫视,http://ipipip/rtp/239.33.5.1:22570
-辽宁影视,http://ipipip/rtp/239.33.4.238:22380
-辽宁影视http://ipipip/rtp/239.33.4.238:22380
-辽宁生活,http://ipipip/rtp/239.33.5.201:24570
-辽宁经济,http://ipipip/rtp/239.33.4.121:21210
+辽宁都市,http://ipipip/rtp/239.33.2.236:22360
 辽宁都市,http://ipipip/rtp/239.33.4.236:22360
-辽宁青少,http://ipipip/rtp/239.33.4.233:22330
-都市剧场,http://ipipip/rtp/239.33.5.95:23510
+辽宁影视剧,http://ipipip/rtp/239.33.2.238:22380
+辽宁影视剧,http://ipipip/rtp/239.33.4.238:22380
+辽宁体育休闲,http://ipipip/rtp/239.33.2.237:22370
+辽宁体育休闲,http://ipipip/rtp/239.33.4.237:22370
+辽宁生活,http://ipipip/rtp/239.33.3.201:24570 
+辽宁生活,http://ipipip/rtp/239.33.5.201:24570
+辽宁教育青少,http://ipipip/rtp/239.33.2.233:22330
+辽宁教育青少,http://ipipip/rtp/239.33.4.233:22330
+辽宁北方,http://ipipip/rtp/239.33.3.202:24580 
+辽宁北方,http://ipipip/rtp/239.33.5.202:24580
+辽宁公共,http://ipipip/udp/239.33.0.122:21220
+辽宁公共,http://ipipip/rtp/239.33.2.122:21220
+辽宁公共,http://ipipip/rtp/239.33.4.122:21220
+辽宁经济,http://ipipip/udp/239.33.0.121:21210
+辽宁经济,http://ipipip/rtp/239.33.2.121:21210
+辽宁经济,http://ipipip/rtp/239.33.4.121:21210
+沈阳新闻综合,http://ipipip/udp/239.33.0.123:21230
+沈阳新闻综合,http://ipipip/rtp/239.33.2.123:21230
+沈阳新闻综合,http://ipipip/rtp/239.33.4.123:21230
+营口新闻综合,http://ipipip/udp/239.33.0.146:21460
+营口新闻综合,http://ipipip/rtp/239.33.2.146:21460
+铁岭新闻综合,http://ipipip/udp/239.33.0.137:21370
+铁岭新闻综合,http://ipipip/rtp/239.33.2.137:21370
+铁岭新闻综合,http://ipipip/rtp/239.33.4.137:21370
+葫芦岛新闻综合,http://ipipip/udp/239.33.0.140:21400 
+葫芦岛新闻综合,http://ipipip/rtp/239.33.2.140:21400
+葫芦岛新闻综合,http://ipipip/rtp/239.33.4.140:21400
+营口公共,http://ipipip/udp/239.33.0.147:21470
+营口公共,http://ipipip/rtp/239.33.2.147:21470
+铁岭公共,http://ipipip/udp/239.33.0.138:21380
+铁岭公共,http://ipipip/rtp/239.33.2.138:21380
+铁岭公共,http://ipipip/rtp/239.33.4.138:21380
+葫芦岛公共,http://ipipip/udp/239.33.0.141:21410 
+葫芦岛公共,http://ipipip/rtp/239.33.2.141:21410
+葫芦岛公共,http://ipipip/rtp/239.33.4.141:21410
+阜新综合,http://ipipip/rtp/239.33.2.250:22500
+阜新综合,http://ipipip/rtp/239.33.4.250:22500
+丹东新闻综合,http://ipipip/udp/239.33.0.143:21430
+丹东新闻综合,http://ipipip/rtp/239.33.2.143:21430
+丹东新闻综合,http://ipipip/rtp/239.33.4.143:21430
+丹东公共,http://ipipip/udp/239.33.0.144:21440
+丹东公共,http://ipipip/rtp/239.33.2.144:21440
+丹东公共,http://ipipip/rtp/239.33.4.144:21440
+阜新教育,http://ipipip/rtp/239.33.2.249:22490
+阜新教育,http://ipipip/rtp/239.33.4.249:22490
+盘锦新闻综合,http://ipipip/rtp/239.33.2.148:21480
+盘锦都市,http://ipipip/rtp/239.33.2.149:21490
+CCTV 4K超高清,http://ipipip/rtp/239.33.2.252:22520
+CCTV 4K超高清,http://ipipip/rtp/239.33.4.252:22520
+CCTV 16 4K奥林匹克,http://ipipip/rtp/239.33.3.102:23580
+CCTV 16 4K奥林匹克,http://ipipip/rtp/239.33.5.102:23580
+北京卫视4K,http://ipipip/rtp/239.33.3.207:24630
+北京卫视4K,http://ipipip/rtp/239.33.5.207:24630
+广东卫视4K,http://ipipip/rtp/239.33.3.210:24660
+广东卫视4K,http://ipipip/rtp/239.33.5.210:24660
+深圳卫视4K,http://ipipip/rtp/239.33.3.209:24650
+深圳卫视4K,http://ipipip/rtp/239.33.5.209:24650
+湖南卫视4K,http://ipipip/rtp/239.33.3.215:24710
+湖南卫视4K,http://ipipip/rtp/239.33.5.215:24710
+江苏卫视4K,http://ipipip/rtp/239.33.3.213:24690
+江苏卫视4K,http://ipipip/rtp/239.33.5.213:24690
+东方卫视4K,http://ipipip/rtp/239.33.3.216:24720
+东方卫视4K,http://ipipip/rtp/239.33.5.216:24720
+浙江卫视4K,http://ipipip/rtp/239.33.3.214:24700
+浙江卫视4K,http://ipipip/rtp/239.33.5.214:24700
+山东卫视4K,http://ipipip/rtp/239.33.3.211:24670
+山东卫视4K,http://ipipip/rtp/239.33.5.211:24670
+四川卫视4K,http://ipipip/rtp/239.33.3.212:24680
+四川卫视4K,http://ipipip/rtp/239.33.5.212:24680
+辽宁卫视4K,http://ipipip/rtp/239.33.3.220:24760
+辽宁卫视4K,http://ipipip/rtp/239.33.5.220:24760
+天津卫视4K,http://ipipip/rtp/239.33.3.221:24770
+天津卫视4K,http://ipipip/rtp/239.33.5.221:24770
+重庆卫视4K,http://ipipip/rtp/239.33.3.222:24780
+重庆卫视4K,http://ipipip/rtp/239.33.5.222:24780
+江西卫视4K,http://ipipip/rtp/239.33.3.223:24790
+江西卫视4K,http://ipipip/rtp/239.33.5.223:24790
+贵州卫视4K,http://ipipip/rtp/239.33.3.224:24800
+贵州卫视4K,http://ipipip/rtp/239.33.5.224:24800
+CCTV 1综合,http://ipipip/udp/239.33.1.2:22580
+CCTV 1综合,http://ipipip/rtp/239.33.3.2:22580
+CCTV 1综合,http://ipipip/rtp/239.33.5.2:22580
+CCTV 2财经,http://ipipip/udp/239.33.1.3:22590
+CCTV 2财经,http://ipipip/rtp/239.33.3.3:22590
+CCTV 2财经,http://ipipip/rtp/239.33.5.3:22590
+CCTV 3综艺,http://ipipip/udp/239.33.0.3:20030
+CCTV 3综艺,http://ipipip/rtp/239.33.3.4:22600
+CCTV 3综艺,http://ipipip/rtp/239.33.5.4:22600
+CCTV 4国际,http://ipipip/udp/239.33.1.40:22960
+CCTV 4国际,http://ipipip/rtp/239.33.3.40:22960
+CCTV 4国际,http://ipipip/rtp/239.33.5.40:22960
+CCTV 4 欧洲,http://ipipip/rtp/239.33.2.223:22230
+CCTV 4 欧洲,http://ipipip/rtp/239.33.4.223:22230
+CCTV 4 美洲,http://ipipip/rtp/239.33.2.224:22240
+CCTV 4 美洲,http://ipipip/rtp/239.33.4.224:22240
+CCTV 5体育,http://ipipip/udp/239.33.1.5:22610
+CCTV 5体育,http://ipipip/rtp/239.33.3.5:22610
+CCTV 5体育,http://ipipip/rtp/239.33.5.5:22610
+CCTV 5+ 体育赛事,http://ipipip/udp/239.33.1.6:22620
+CCTV 5+ 体育赛事,http://ipipip/rtp/239.33.3.6:22620
+CCTV 5+ 体育赛事,http://ipipip/rtp/239.33.5.6:22620
+CCTV 6电影,http://ipipip/udp/239.33.0.6:20060
+CCTV 6电影,http://ipipip/rtp/239.33.3.7:22630
+CCTV 6电影,http://ipipip/rtp/239.33.5.7:22630
+CCTV 7国防军事,http://ipipip/udp/239.33.1.73:23290
+CCTV 7国防军事,http://ipipip/rtp/239.33.3.73:23290
+CCTV 7国防军事,http://ipipip/rtp/239.33.5.73:23290
+CCTV 8电视剧,http://ipipip/udp/239.33.0.8:20080
+CCTV 8电视剧,http://ipipip/rtp/239.33.3.9:22650
+CCTV 8电视剧,http://ipipip/rtp/239.33.5.9:22650
+CCTV 9纪录,http://ipipip/udp/239.33.1.10:22660
+CCTV 9纪录,http://ipipip/rtp/239.33.3.10:22660
+CCTV 9纪录,http://ipipip/rtp/239.33.5.10:22660
+CCTV 10科教,http://ipipip/udp/239.33.1.11:22670
+CCTV 10科教,http://ipipip/rtp/239.33.3.11:22670
+CCTV 10科教,http://ipipip/rtp/239.33.5.11:22670
+CCTV 11戏曲,http://ipipip/udp/239.33.0.11:20110
+CCTV 11戏曲,http://ipipip/rtp/239.33.2.11:20110
+CCTV 11戏曲,http://ipipip/rtp/239.33.4.11:20110
+CCTV 12社会与法,http://ipipip/udp/239.33.1.12:22680
+CCTV 12社会与法,http://ipipip/rtp/239.33.3.12:22680
+CCTV 12社会与法,http://ipipip/rtp/239.33.5.12:22680
+CCTV 13新闻,http://ipipip/udp/239.33.0.13:20130
+CCTV 13新闻,http://ipipip/rtp/239.33.2.13:20130
+CCTV 13新闻,http://ipipip/rtp/239.33.4.13:20130
+CCTV 14少儿,http://ipipip/udp/239.33.1.13:22690
+CCTV 14少儿,http://ipipip/rtp/239.33.3.13:22690
+CCTV 14少儿,http://ipipip/rtp/239.33.5.13:22690
+CCTV 15音乐,http://ipipip/udp/239.33.0.15:20150
+CCTV 15音乐,http://ipipip/rtp/239.33.2.15:20150
+CCTV 15音乐,http://ipipip/rtp/239.33.4.15:20150
+CCTV 16奥林匹克,http://ipipip/rtp/239.33.2.211:22110
+CCTV 16奥林匹克,http://ipipip/rtp/239.33.4.211:22110
+CCTV 17农业农村,http://ipipip/udp/239.33.1.8:22640
+CCTV 17农业农村,http://ipipip/rtp/239.33.3.8:22640
+CCTV 17农业农村,http://ipipip/rtp/239.33.5.8:22640
+CETV1,http://ipipip/udp/239.33.1.45:23010
+CETV1,http://ipipip/rtp/239.33.3.45:23010
+CETV1,http://ipipip/rtp/239.33.5.45:23010
+CETV4,http://ipipip/rtp/239.33.2.220:22200
+CETV4,http://ipipip/rtp/239.33.4.220:22200
+CGTN 英语新闻,http://ipipip/udp/239.33.1.43:22990
+CGTN 英语新闻,http://ipipip/rtp/239.33.3.43:22990
+CGTN 英语新闻,http://ipipip/rtp/239.33.5.43:22990
+CGTN 纪录（国际版）,http://ipipip/udp/239.33.1.44:23000
+CGTN 纪录（国际版）,http://ipipip/rtp/239.33.3.44:23000
+CGTN 纪录（国际版）,http://ipipip/rtp/239.33.5.44:23000
+CGTN 俄语国际,http://ipipip/rtp/239.33.2.228:22280
+CGTN 俄语国际,http://ipipip/rtp/239.33.4.228:22280
+CGTN 西班牙语国际,http://ipipip/rtp/239.33.2.225:22250
+CGTN 西班牙语国际,http://ipipip/rtp/239.33.4.225:22250
+CGTN 阿拉伯语国际,http://ipipip/rtp/239.33.2.227:22270
+CGTN 阿拉伯语国际,http://ipipip/rtp/239.33.4.227:22270
+CGTN 法语国际,http://ipipip/rtp/239.33.2.226:22260
+CGTN 法语国际,http://ipipip/rtp/239.33.4.226:22260
+北京卫视,http://ipipip/udp/239.33.1.21:22770
+北京卫视,http://ipipip/rtp/239.33.3.21:22770
+北京卫视,http://ipipip/rtp/239.33.5.21:22770
+天津卫视,http://ipipip/udp/239.33.1.22:22780
+天津卫视,http://ipipip/rtp/239.33.3.22:22780
+天津卫视,http://ipipip/rtp/239.33.5.22:22780
+上海东方卫视,http://ipipip/udp/239.33.1.24:22800
+上海东方卫视,http://ipipip/rtp/239.33.3.24:22800
+上海东方卫视,http://ipipip/rtp/239.33.5.24:22800
+重庆卫视,http://ipipip/udp/239.33.1.41:22970
+重庆卫视,http://ipipip/rtp/239.33.3.41:22970
 重庆卫视,http://ipipip/rtp/239.33.5.41:22970
-金色学堂,http://ipipip/rtp/239.33.5.90:23460
-金鹰卡通,http://ipipip/rtp/239.33.4.234:22340
-金鹰纪实,http://ipipip/rtp/239.33.5.26:22820
+浙江卫视,http://ipipip/udp/239.33.1.51:23070
+浙江卫视,http://ipipip/rtp/239.33.3.51:23070
+浙江卫视,http://ipipip/rtp/239.33.5.51:23070
+江苏卫视,http://ipipip/udp/239.33.1.52:23080
+江苏卫视,http://ipipip/rtp/239.33.3.52:23080
+江苏卫视,http://ipipip/rtp/239.33.5.52:23080
+安徽卫视,http://ipipip/udp/239.33.1.16:22720
+安徽卫视,http://ipipip/rtp/239.33.3.16:22720
+安徽卫视,http://ipipip/rtp/239.33.5.16:22720
+湖南卫视,http://ipipip/udp/239.33.1.15:22710
+湖南卫视,http://ipipip/rtp/239.33.3.15:22710
+湖南卫视,http://ipipip/rtp/239.33.5.15:22710
+吉林卫视,http://ipipip/udp/239.33.1.72:23280
+吉林卫视,http://ipipip/rtp/239.33.3.72:23280
+吉林卫视,http://ipipip/rtp/239.33.5.72:23280
+山东卫视,http://ipipip/udp/239.33.1.18:22740
+山东卫视,http://ipipip/rtp/239.33.3.18:22740
+山东卫视,http://ipipip/rtp/239.33.5.18:22740
+四川卫视,http://ipipip/udp/239.33.1.42:22980
+四川卫视,http://ipipip/rtp/239.33.3.42:22980
+四川卫视,http://ipipip/rtp/239.33.5.42:22980
+广东卫视,http://ipipip/udp/239.33.1.19:22750
+广东卫视,http://ipipip/rtp/239.33.3.19:22750
+广东卫视,http://ipipip/rtp/239.33.5.19:22750
+黑龙江卫视,http://ipipip/udp/239.33.1.14:22700
+黑龙江卫视,http://ipipip/rtp/239.33.3.14:22700
 黑龙江卫视,http://ipipip/rtp/239.33.5.14:22700
+湖北卫视,http://ipipip/udp/239.33.1.17:22730
+湖北卫视,http://ipipip/rtp/239.33.3.17:22730
+湖北卫视,http://ipipip/rtp/239.33.5.17:22730
+江西卫视,http://ipipip/rtp/239.33.2.216:22160
+江西卫视,http://ipipip/rtp/239.33.4.216:22160
+河北卫视,http://ipipip/rtp/239.33.2.217:22170
+河北卫视,http://ipipip/rtp/239.33.4.217:22170
+河南卫视,http://ipipip/rtp/239.33.2.218:22180
+河南卫视,http://ipipip/rtp/239.33.4.218:22180
+福建东南卫视,http://ipipip/udp/239.33.1.55:23110
+福建东南卫视,http://ipipip/rtp/239.33.3.55:23110
+福建东南卫视,http://ipipip/rtp/239.33.5.55:23110
+海南卫视,http://ipipip/udp/239.33.1.74:23300
+海南卫视,http://ipipip/rtp/239.33.3.74:23300
+海南卫视,http://ipipip/rtp/239.33.5.74:23300
+云南卫视,http://ipipip/rtp/239.33.2.219:22190
+云南卫视,http://ipipip/rtp/239.33.4.219:22190
+贵州卫视,http://ipipip/udp/239.33.1.71:23270
+贵州卫视,http://ipipip/rtp/239.33.3.71:23270
+贵州卫视,http://ipipip/rtp/239.33.5.71:23270
+广西卫视,http://ipipip/rtp/239.33.2.215:22150
+广西卫视,http://ipipip/rtp/239.33.4.215:22150
+深圳卫视,http://ipipip/udp/239.33.1.20:22760
+深圳卫视,http://ipipip/rtp/239.33.3.20:22760
+深圳卫视,http://ipipip/rtp/239.33.5.20:22760
+三沙卫视,http://ipipip/rtp/239.33.2.247:22470
+三沙卫视,http://ipipip/rtp/239.33.4.247:22470
+青海卫视,http://ipipip/udp/239.33.0.62:20620
+青海卫视,http://ipipip/rtp/239.33.2.62:20620
+青海卫视,http://ipipip/rtp/239.33.4.62:20620
+山西卫视,http://ipipip/udp/239.33.0.46:20460
+山西卫视,http://ipipip/rtp/239.33.2.46:20460
+山西卫视,http://ipipip/rtp/239.33.4.46:20460
+陕西卫视,http://ipipip/udp/239.33.0.59:20590
+陕西卫视,http://ipipip/rtp/239.33.2.59:20590
+陕西卫视,http://ipipip/rtp/239.33.4.59:20590
+内蒙古卫视,http://ipipip/udp/239.33.0.60:20600
+内蒙古卫视,http://ipipip/rtp/239.33.2.60:20600
+内蒙古卫视,http://ipipip/rtp/239.33.4.60:20600
+宁夏卫视,http://ipipip/udp/239.33.0.61:20610
+宁夏卫视,http://ipipip/rtp/239.33.2.61:20610
+宁夏卫视,http://ipipip/rtp/239.33.4.61:20610
+厦门卫视,http://ipipip/udp/239.33.0.56:20560
+厦门卫视,http://ipipip/rtp/239.33.2.56:20560
+厦门卫视,http://ipipip/rtp/239.33.4.56:20560
+新疆卫视,http://ipipip/udp/239.33.0.63:20630
+新疆卫视,http://ipipip/rtp/239.33.2.63:20630
+新疆卫视,http://ipipip/rtp/239.33.4.63:20630
+甘肃卫视,http://ipipip/udp/239.33.0.64:20640
+甘肃卫视,http://ipipip/rtp/239.33.2.64:20640
+甘肃卫视,http://ipipip/rtp/239.33.4.64:20640
+西藏卫视,http://ipipip/udp/239.33.0.65:20650
+西藏卫视,http://ipipip/rtp/239.33.2.65:20650
+西藏卫视,http://ipipip/rtp/239.33.4.65:20650
+山东教育卫视,http://ipipip/rtp/239.33.3.79:23350
+山东教育卫视,http://ipipip/rtp/239.33.5.79:23350
+兵团卫视,http://ipipip/udp/239.33.0.68:20680
+兵团卫视,http://ipipip/rtp/239.33.2.68:20680
+兵团卫视,http://ipipip/rtp/239.33.4.68:20680
+农林卫视,http://ipipip/udp/239.33.0.69:20690
+农林卫视,http://ipipip/rtp/239.33.2.69:20690
+农林卫视,http://ipipip/rtp/239.33.4.69:20690
+延边卫视,http://ipipip/rtp/239.33.3.80:23360
+延边卫视,http://ipipip/rtp/239.33.5.80:23360
+西藏卫视（藏语）,http://ipipip/rtp/239.33.3.78:23340
+西藏卫视（藏语）,http://ipipip/rtp/239.33.5.78:23340
+安多藏语综合,http://ipipip/rtp/239.33.3.76:23320
+安多藏语综合,http://ipipip/rtp/239.33.5.76:23320
+康巴藏语综合,http://ipipip/rtp/239.33.3.77:23330
+康巴藏语综合,http://ipipip/rtp/239.33.5.77:23330
+金鹰纪实,http://ipipip/udp/239.33.1.26:22820
+金鹰纪实,http://ipipip/rtp/239.33.3.26:22820
+金鹰纪实,http://ipipip/rtp/239.33.5.26:22820
+北京纪实科教,http://ipipip/udp/239.33.1.25:22810
+北京纪实科教,http://ipipip/rtp/239.33.3.25:22810
+北京纪实科教,http://ipipip/rtp/239.33.5.25:22810
+环球奇观,http://ipipip/rtp/239.33.2.150:21500
+环球奇观,http://ipipip/rtp/239.33.4.150:21500
+足球,http://ipipip/rtp/239.33.2.151:21510
+足球,http://ipipip/rtp/239.33.4.151:21510
+高尔夫网球,http://ipipip/rtp/239.33.3.88:23440
+高尔夫网球,http://ipipip/rtp/239.33.5.88:23440
+快乐垂钓,http://ipipip/udp/239.33.1.69:23250
+快乐垂钓,http://ipipip/rtp/239.33.3.69:23250
+快乐垂钓,http://ipipip/rtp/239.33.5.69:23250
+文物宝库,http://ipipip/rtp/239.33.2.214:22140
+文物宝库,http://ipipip/rtp/239.33.4.214:22140
+梨园,http://ipipip/rtp/239.33.2.212:22120
+梨园,http://ipipip/rtp/239.33.4.212:22120
+武术世界,http://ipipip/rtp/239.33.2.213:22130
+武术世界,http://ipipip/rtp/239.33.4.213:22130
+CHC动作电影,http://ipipip/rtp/239.33.2.207:22070
+CHC动作电影,http://ipipip/rtp/239.33.4.207:22070
+CHC影迷电影,http://ipipip/rtp/239.33.2.209:22090
+CHC影迷电影,http://ipipip/rtp/239.33.4.209:22090
+CHC家庭影院,http://ipipip/rtp/239.33.2.210:22100
+CHC家庭影院,http://ipipip/rtp/239.33.4.210:22100
+第一剧场,http://ipipip/udp/239.33.0.90:20900
+第一剧场,http://ipipip/rtp/239.33.2.90:20900
+第一剧场,http://ipipip/rtp/239.33.4.90:20900
+怀旧剧场,http://ipipip/udp/239.33.0.93:20930
+怀旧剧场,http://ipipip/rtp/239.33.2.93:20930
+怀旧剧场,http://ipipip/rtp/239.33.4.93:20930
+风云剧场,http://ipipip/udp/239.33.0.92:20920
+风云剧场,http://ipipip/rtp/239.33.2.92:20920
+风云剧场,http://ipipip/rtp/239.33.4.92:20920
+风云足球,http://ipipip/udp/239.33.0.89:20890
+风云足球,http://ipipip/rtp/239.33.2.89:20890
+风云足球,http://ipipip/rtp/239.33.4.89:20890
+风云音乐,http://ipipip/udp/239.33.0.94:20940
+风云音乐,http://ipipip/rtp/239.33.2.94:20940
+风云音乐,http://ipipip/rtp/239.33.4.94:20940
+央视台球,http://ipipip/udp/239.33.0.126:21260
+央视台球,http://ipipip/rtp/239.33.2.126:21260
+央视台球,http://ipipip/rtp/239.33.4.126:21260
+央视文化精品,http://ipipip/udp/239.33.0.95:20950
+央视文化精品,http://ipipip/rtp/239.33.2.95:20950
+央视文化精品,http://ipipip/rtp/239.33.4.95:20950
+世界地理,http://ipipip/udp/239.33.0.91:20910
+世界地理,http://ipipip/rtp/239.33.2.91:20910
+世界地理,http://ipipip/rtp/239.33.4.91:20910
+兵器科技,http://ipipip/udp/239.33.0.125:21250
+兵器科技,http://ipipip/rtp/239.33.2.125:21250
+兵器科技,http://ipipip/rtp/239.33.4.125:21250
+女性时尚,http://ipipip/udp/239.33.0.97:20970
+女性时尚,http://ipipip/rtp/239.33.2.97:20970
+女性时尚,http://ipipip/rtp/239.33.4.97:20970
+电视指南,http://ipipip/udp/239.33.0.88:20880
+电视指南,http://ipipip/rtp/239.33.2.88:20880
+电视指南,http://ipipip/rtp/239.33.4.88:20880
+书画,http://ipipip/rtp/239.33.3.94:23500
+书画,http://ipipip/rtp/239.33.5.94:23500
+国学,http://ipipip/rtp/239.33.3.98:23540
+国学,http://ipipip/rtp/239.33.5.98:23540
+老故事,http://ipipip/rtp/239.33.3.99:23550
+老故事,http://ipipip/rtp/239.33.5.99:23550
+家庭理财,http://ipipip/udp/239.33.0.24:20240
+家庭理财,http://ipipip/rtp/239.33.2.24:20240
+家庭理财,http://ipipip/rtp/239.33.4.24:20240
+中华特产,http://ipipip/rtp/239.33.2.145:21450
+中华特产,http://ipipip/rtp/239.33.4.145:21450
+睛彩竞技,http://ipipip/udp/239.33.0.243:22430
+睛彩竞技,http://ipipip/rtp/239.33.2.243:22430
+睛彩竞技,http://ipipip/rtp/239.33.4.243:22430
+睛彩篮球,http://ipipip/udp/239.33.0.244:22440
+睛彩篮球,http://ipipip/rtp/239.33.2.244:22440
+睛彩篮球,http://ipipip/rtp/239.33.4.244:22440
+睛彩青少,http://ipipip/udp/239.33.0.245:22450
+睛彩青少,http://ipipip/rtp/239.33.2.245:22450
+睛彩青少,http://ipipip/rtp/239.33.4.245:22450
+睛彩广场舞,http://ipipip/udp/239.33.0.246:22460
+睛彩广场舞,http://ipipip/rtp/239.33.2.246:22460
+睛彩广场舞,http://ipipip/rtp/239.33.4.246:22460
+金鹰卡通,http://ipipip/rtp/239.33.2.234:22340
+金鹰卡通,http://ipipip/rtp/239.33.4.234:22340
+卡酷少儿,http://ipipip/rtp/239.33.2.240:22400
+卡酷少儿,http://ipipip/rtp/239.33.4.240:22400
+优漫卡通,http://ipipip/udp/239.33.0.72:20720
+优漫卡通,http://ipipip/rtp/239.33.2.72:20720
+优漫卡通,http://ipipip/rtp/239.33.4.72:20720
+嘉佳卡通,http://ipipip/udp/239.33.0.73:20730
+嘉佳卡通,http://ipipip/rtp/239.33.2.73:20730
+嘉佳卡通,http://ipipip/rtp/239.33.4.73:20730
+辽宁宜佳购物,http://ipipip/rtp/239.33.2.239:22390
+辽宁宜佳购物,http://ipipip/rtp/239.33.4.239:22390
+央广购物,http://ipipip/udp/239.33.0.130:21300
+央广购物,http://ipipip/rtp/239.33.2.130:21300
+央广购物,http://ipipip/rtp/239.33.4.130:21300
+优购物,http://ipipip/rtp/239.33.2.242:22420
+优购物,http://ipipip/rtp/239.33.4.242:22420
+聚鲨环球精选,http://ipipip/rtp/239.33.2.232:22320
+聚鲨环球精选,http://ipipip/rtp/239.33.4.232:22320
 
