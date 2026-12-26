@@ -2,18 +2,18 @@
 从 'ip/浙江电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
 连接成功 5 个,开始测速（并发 5）······
-[测速] www.nlmxy.cn:4000  ->  58.51 k
-[测速] dootask.nlmxy.cn:4000  ->  49.69 k
-[测速] zjhuct.synology.me:8881  ->  1.05 M
-[测速] bit.nlmxy.cn:4000  ->  55.79 k
-[测速] www.kod.nlmxy.cn:4000  ->  52.41 k
+[测速] dootask.nlmxy.cn:4000  ->  212.34 k
+[测速] www.kod.nlmxy.cn:4000  ->  185.02 k
+[测速] bit.nlmxy.cn:4000  ->  216.39 k
+[测速] zjhuct.synology.me:8881  ->  887.60 k
+[测速] www.nlmxy.cn:4000  ->  199.58 k
 测速完成，共 5 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-zjhuct.synology.me:8881 1.05 M
-www.nlmxy.cn:4000      58.51 k
-bit.nlmxy.cn:4000      55.79 k
-www.kod.nlmxy.cn:4000  52.41 k
-dootask.nlmxy.cn:4000  49.69 k
+zjhuct.synology.me:8881 887.60 k
+bit.nlmxy.cn:4000      216.39 k
+dootask.nlmxy.cn:4000  212.34 k
+www.nlmxy.cn:4000      199.58 k
+www.kod.nlmxy.cn:4000  185.02 k
 ---------------------------
 浙江电信 测试完成，生成可用文件：'txt/浙江电信.txt'
